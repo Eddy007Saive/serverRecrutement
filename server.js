@@ -1005,7 +1005,7 @@ app.post('/webhook/trier/profils', async (req, res) => {
   try {
     sendEvent('start', { message: 'Triage des validation des profils en cours...' });
 
-    const webhookUrl = 'https://n8n.srv903010.hstgr.cloud/webhook/trier/profils';
+    const webhookUrl = 'https://n8n.srv903010.hstgr.cloud/webhook/recrutement/trier/profils';
     const response = await axios.post(webhookUrl, { id });
 
     let data = response.data;
