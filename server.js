@@ -998,7 +998,7 @@ app.post('/webhook/retrier/profils', async (req, res) => {
   }
 });
 
-app.post('/webhook/recrutement/trier/profils', async (req, res) => {
+app.post('/webhook/trier/profils', async (req, res) => {
   const { sendEvent } = createSSEResponse(res);
   const { id } = req.body;
 
